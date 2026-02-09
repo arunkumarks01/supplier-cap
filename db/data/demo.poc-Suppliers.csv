@@ -1,0 +1,3 @@
+SupplierID,SupplierName,OverallStatus,WarningCount,PaymentBlock,PurchasingBlock,VendorDeletion,CompanyDeletion,PerformanceScore,ResolutionCount
+0010000481,KANOO,Blocked,2,Block,Yes,No,Yes,0,0
+0010001474,MOHAMMED ALI HUSSAIN ABBAD EST,Blocked,3,Block,Block,No,Yes,0,0

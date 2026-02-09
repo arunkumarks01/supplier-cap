@@ -1,0 +1,10 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m">
+  <HBox alignItems="Center" justifyContent="Start">
+    <Text text="{WarningCount}" />
+    <Button
+      type="Transparent"
+      icon="sap-icon://message-warning"
+      tooltip="Warnings"
+      press=".onWarningPress" />
+  </HBox>
+</core:FragmentDefinition>

@@ -1,0 +1,24 @@
+<core:FragmentDefinition
+  xmlns:core="sap.ui.core"
+  xmlns:mdc="sap.ui.mdc.table"
+  xmlns:m="sap.m">
+
+  <mdc:Column
+    header="Warning"
+    dataProperty="WarningCount"
+    width="8rem"
+    sortProperty="WarningCount"
+    filterProperty="WarningCount"
+    p13nData='{"columnKey":"Warning","leadingProperty":"WarningCount","sortProperty":"WarningCount","filterProperty":"WarningCount","columnIndex":4}'>
+    <mdc:template>
+      <m:HBox alignItems="Center" justifyContent="Start">
+        <m:Text text="{WarningCount}" />
+        <m:Button
+          type="Transparent"
+          icon="sap-icon://message-warning"
+          tooltip="Warnings"
+          press=".onWarningPress" />
+      </m:HBox>
+    </mdc:template>
+  </mdc:Column>
+</core:FragmentDefinition>
